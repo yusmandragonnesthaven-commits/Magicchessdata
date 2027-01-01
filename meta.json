@@ -1,0 +1,253 @@
+{
+  "patch": "S8.1",
+  "tanggal": "1 Januari 2027",
+  "sumber": "loadoutgg.com (daftar komposisi Desember 2026)",
+  "komposisi": [
+    {
+      "nama": "Dawnbringer + Titan",
+      "tier": "S",
+      "inti": "Balmond",
+      "komandan": "Brody",
+      "sinergi": {
+        "Dawnbringer": 6,
+        "Titan": 4,
+        "Dauntless": 2,
+        "Defender": 2
+      },
+      "hero": [
+        "Balmond",
+        "Terizla",
+        "Yu Zhong",
+        "Eudora",
+        "Karina",
+        "Lapu-Lapu",
+        "Angela",
+        "Argus",
+        "Grock",
+        "Bruno"
+      ],
+      "item": "Antique Cuirass, War Axe, Thunder Belt, Dominance Ice",
+      "awal": "Lewati Echomancer. Beli Angela, Lapu-Lapu, Grock untuk menang ronde awal sambil Equipment tumbuh.",
+      "lemah": "Lawan 6 Swiftblade yang menembus pertahanan. Biaya bintang 3 Balmond naik sejak November."
+    },
+    {
+      "nama": "Dragonslayer + Phasewarper + Bruiser",
+      "tier": "S",
+      "inti": "Kimmy",
+      "komandan": "Dyrroth",
+      "sinergi": {
+        "Bruiser": 4,
+        "Dragonslayer": 4,
+        "Phasewarper": 3,
+        "Frostrider": 2
+      },
+      "hero": [
+        "Kimmy",
+        "Popol",
+        "Ling",
+        "Valir",
+        "Masha",
+        "Natsu",
+        "Kupa",
+        "Aldous",
+        "Kadita",
+        "Harley"
+      ],
+      "item": "Demon Hunter Sword, Ice Queen Wand, Winter Crown, Golden Staff",
+      "awal": "Pakai Echomancer, berharap dapat Moskov. Kunci toko saat memegang dua Scavenger.",
+      "lemah": "Berebut Kimmy. Kimmy bintang 2 jauh lebih lemah daripada bintang 3."
+    },
+    {
+      "nama": "Swiftblade + Phasewarper",
+      "tier": "S",
+      "inti": "Popol",
+      "komandan": "Gusion",
+      "sinergi": {
+        "Swiftblade": 6,
+        "Phasewarper": 3,
+        "Frostrider": 3
+      },
+      "hero": [
+        "Popol",
+        "Ling",
+        "Fanny",
+        "Gray",
+        "Karina",
+        "Kupa",
+        "Kadita",
+        "Harley",
+        "Yi Sun-shin",
+        "Leo"
+      ],
+      "item": "Winter Crown, Blade of Despair, Haas' Claws, Sea Halberd",
+      "awal": "Echomancer bersama Harley. Karina dan Yi Sun-shin murah untuk bintang 2.",
+      "lemah": "Stun saat Ling dan Fanny mendarat, atau barisan Defender penuh ketika carry masih bintang 1."
+    },
+    {
+      "nama": "Dragonslayer + Titan",
+      "tier": "S",
+      "inti": "Ling",
+      "komandan": "Alice",
+      "sinergi": {
+        "Dragonslayer": 4,
+        "Titan": 4
+      },
+      "hero": [
+        "Ling",
+        "Kimmy",
+        "Balmond",
+        "Argus",
+        "Grock",
+        "Bruno",
+        "Valir",
+        "Masha",
+        "Thamuz",
+        "Melissa"
+      ],
+      "item": "Blade of Despair, War Axe, Haas' Claws, Sea Halberd",
+      "awal": "Sumber tidak memberi saran khusus.",
+      "lemah": "Ada pemain lain yang juga memakai Ling, atau permainan sampai ke Ultra Synergy."
+    },
+    {
+      "nama": "Titan + Mage",
+      "tier": "S",
+      "inti": "Pharsa",
+      "komandan": "Vale",
+      "sinergi": {
+        "Titan": 6,
+        "Mage": 4,
+        "Scavenger": 2
+      },
+      "hero": [
+        "Pharsa",
+        "Valentina",
+        "Balmond",
+        "Argus",
+        "Grock",
+        "Bruno",
+        "Helcurt",
+        "Lucy",
+        "Kadita",
+        "Sora"
+      ],
+      "item": "Spellblade Talisman, Holy Crystal, Glowing Wand, Ice Queen Wand",
+      "awal": "Buka dengan Echomancer, ganti saat Echo Energy sekitar 350.",
+      "lemah": "Titan 6 di-nerf 16 Desember, jadi Mage wajib dinaikkan bintangnya."
+    },
+    {
+      "nama": "FAIRY TAIL + Weapon Master",
+      "tier": "S",
+      "inti": "Erza",
+      "komandan": "Ruby",
+      "sinergi": {
+        "FAIRY TAIL": 6,
+        "Weapon Master": 5
+      },
+      "hero": [
+        "Erza",
+        "Natsu",
+        "Thamuz",
+        "Leomord",
+        "Argus",
+        "Gray",
+        "Lucy",
+        "Juvia",
+        "Wendy",
+        "Cici"
+      ],
+      "item": "Golden Staff, Haas' Claws, Winter Crown, Demon Hunter Sword",
+      "awal": "Helcurt bintang 2 untuk ronde awal bersama Shadeweaver. Tambah Angela untuk Scavenger kedua.",
+      "lemah": "Crowd control, 6 Dauntless + 6 Titan, dan pemain Erza kedua."
+    },
+    {
+      "nama": "Frostrider + Weapon Master",
+      "tier": "S",
+      "inti": "Leomord",
+      "komandan": "Lukas",
+      "sinergi": {
+        "Frostrider": 4,
+        "Weapon Master": 3,
+        "Defender": 2,
+        "Echomancer": 2
+      },
+      "hero": [
+        "Leomord",
+        "Kupa",
+        "Barbiel",
+        "Popol",
+        "Thamuz",
+        "Argus",
+        "Harley",
+        "Bane"
+      ],
+      "item": "Antique Cuirass, Haas' Claws, Thunder Belt, Winter Crown",
+      "awal": "Echomancer di awal (Harley), Phasewarper belakangan.",
+      "lemah": "Sesama Frostrider yang ekonominya lebih baik."
+    },
+    {
+      "nama": "Popol & Kupa Frostrider",
+      "tier": "S",
+      "inti": "Popol",
+      "komandan": "Kalea",
+      "sinergi": {
+        "Defender": 4,
+        "Frostrider": 4,
+        "Phasewarper": 3,
+        "Echomancer": 2
+      },
+      "hero": [
+        "Popol",
+        "Kupa",
+        "Barbiel",
+        "Leomord",
+        "Hylos",
+        "Atlas",
+        "Bane",
+        "Kadita",
+        "Harley",
+        "Thamuz"
+      ],
+      "item": "Winter Crown, Blade of Despair, Haas' Claws, Sea Halberd",
+      "awal": "Echomancer dulu, lanjutkan kalau mendapat Bane.",
+      "lemah": "Popol sering diperebutkan. Kupa bintang 1 kurang membantu."
+    }
+  ],
+  "opHero": {
+    "Balmond": "Carry di komposisi tier S",
+    "Kimmy": "Carry di komposisi tier S",
+    "Popol": "Carry di komposisi tier S",
+    "Ling": "Carry di komposisi tier S",
+    "Pharsa": "Carry di komposisi tier S",
+    "Erza": "Carry di komposisi tier S",
+    "Leomord": "Carry di komposisi tier S"
+  },
+  "opSinergi": {
+    "Titan": "Dipakai di 2 atau lebih komposisi tier S",
+    "Phasewarper": "Dipakai di 2 atau lebih komposisi tier S",
+    "Dragonslayer": "Dipakai di 2 atau lebih komposisi tier S",
+    "Frostrider": "Dipakai di 2 atau lebih komposisi tier S",
+    "Weapon Master": "Dipakai di 2 atau lebih komposisi tier S"
+  },
+  "perubahan": [
+    {
+      "nama": "Karina",
+      "jenis": "buff",
+      "ket": "16 Des: skill bintang 2 naik dari 500% ke 610%"
+    },
+    {
+      "nama": "Aldous",
+      "jenis": "buff",
+      "ket": "16 Des: di-buff"
+    },
+    {
+      "nama": "Titan",
+      "jenis": "nerf",
+      "ket": "16 Des: bonus Super Mecha di 6 Titan dikurangi"
+    },
+    {
+      "nama": "Ruby",
+      "jenis": "nerf",
+      "ket": "16 Des: komandan sedikit dipangkas"
+    }
+  ]
+}
